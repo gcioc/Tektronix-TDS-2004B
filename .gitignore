@@ -1,0 +1,7 @@
+# pycache and compiled Python files
+__pycache__/
+*.py[cod]
+*.class
+
+# .venv
+.venv/
